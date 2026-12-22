@@ -1,0 +1,31 @@
+
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build DS Project",
+            "type": "shell",
+            "command": "g++",
+            "args": [
+                "-std=c++17",
+                "-g",
+                "src/main.cpp",
+                "src/Package.cpp",
+                "src/AVLTreeScheduler.cpp",
+                "src/MinHeapScheduler.cpp",
+                "src/LinkedlistScheduler.cpp",
+                "src/Benchmark.cpp",
+                "-o",
+                "Package.exe"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$gcc"]
+        }
+    ]
+}

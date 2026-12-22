@@ -1,7 +1,9 @@
+
 CXX = g++
 CXXFLAGS = -std=c++17 -O2 -Wall -Wextra -Isrc
 
-SRC_SCHEDULER = src/main.cpp src/Package.cpp src/LinkedListScheduler.cpp src/AVLTreeScheduler.cpp src/MinHeapScheduler.cpp src/Benchmark.cpp
+SRC_SCHEDULER = src/main.cpp src/Package.cpp src/LinkedlistScheduler.cpp src/AVLTreeScheduler.cpp src/MinHeapScheduler.cpp src/Benchmark.cpp
+
 SRC_DATASET = data_scripts/generate_dataset.cpp
 
 all: build/scheduler.exe build/generate_dataset.exe
@@ -17,3 +19,5 @@ build/generate_dataset.exe: $(SRC_DATASET) | build
 
 clean:
 	if exist build rmdir /s /q build
+
+.PHONY: all clean
